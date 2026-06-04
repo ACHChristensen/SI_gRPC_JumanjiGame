@@ -1,3 +1,5 @@
+//TEMPLATE
+
 syntax = "proto3";
 
 option csharp_namespace = "GameService";

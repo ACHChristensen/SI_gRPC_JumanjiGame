@@ -1,6 +1,8 @@
-using Grpc.Core;
+/*using Grpc.Core;
 
 namespace GameService.Services;
+
+//TEMPLATE CODE FOR GREETER SERVICE, YOU CAN DELETE THIS FILE IF YOU DON'T NEED IT
 
 public class GreeterService(ILogger<GreeterService> logger) : Greeter.GreeterBase
 {
@@ -14,3 +16,4 @@ public class GreeterService(ILogger<GreeterService> logger) : Greeter.GreeterBas
         });
     }
 }
+*/

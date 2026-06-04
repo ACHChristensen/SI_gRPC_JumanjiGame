@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+option csharp_namespace = "GameService.Services.DomainServices";
+
+package game;
+
+// Definition.
+service GameAdapters {
+  rpc RollDice (EyesRolled) returns (PermissionStatus);
+  rpc Move (stream BoardAdded) returns (stream next_move);
+}
+
+message EyesRolled {
+  string player = 1;
+  int32 dice_a_eyes = 2;
+  int32 dice_b_eyes = 3;
+}
+
+message PermissionStatus {
+  string status = 1;
+}
+
+message Fields {
+  repeated Field field = 2;
+}
+
+message Field {
+  int32 move
+  int32 mm_width = 1;
+  int32 mm_length = 2;
+}
+
